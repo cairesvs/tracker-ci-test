@@ -1,6 +1,12 @@
-on: pull_request
+name: Checks
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
 jobs:
-  check:
+  quick:
+    if: true
     runs-on: ubuntu-latest
     steps:
-      - run: 'true'
+      - run: sleep 1
+  call:
+    uses: ./.github/workflows/draft-reusable.yml
