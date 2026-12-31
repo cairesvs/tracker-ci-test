@@ -1,10 +1,6 @@
-name: Checks
-on:
-  pull_request:
-    types: [opened, synchronize, reopened]
+on: pull_request
 jobs:
-  quick:
-    if: true
+  check:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 1
+      - run: 'true'
