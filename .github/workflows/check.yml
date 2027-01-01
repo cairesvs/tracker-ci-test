@@ -1,16 +1,10 @@
 name: Checks
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened, synchronize]
 jobs:
   quick:
     if: true
-    runs-on: ubuntu-latest
-    steps:
-      - run: sleep 40
-  full:
-    if: github.event.pull_request.draft == false
-    needs: quick
     runs-on: ubuntu-latest
     steps:
       - run: sleep 1
