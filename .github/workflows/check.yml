@@ -1,10 +1,10 @@
 name: Checks
 on:
   pull_request:
-    types: [ready_for_review]
+    types: [opened, synchronize]
 jobs:
-  late:
+  quick:
     if: true
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 45
+      - run: sleep 1
